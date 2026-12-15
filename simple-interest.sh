@@ -1,7 +1,10 @@
 #!/bin/bash
-read -p "Enter the principal amount: " principal
-read -p "Enter the rate of interest (per year): " rate
-read -p "Enter the time period (in years): " time
+echo "Enter the principal:"
+read p
+echo "Enter rate of interest per year:"
+read r
+echo "Enter time period in years:"
+read t
 
-interest=$(awk -v p="$principal" -v r="$rate" -v t="$time" 'BEGIN { printf "%.2f", (p * r * t) / 100 }')
-echo "Simple Interest: $interest"
+si=$(echo "scale=2; ($p * $r * $t) / 100" | bc)
+echo "Simple Interest is: $si"
