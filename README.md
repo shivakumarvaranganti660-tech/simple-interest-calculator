@@ -4,12 +4,12 @@ A straightforward tool that calculates the simple interest and total amount base
 
 ## Formula Used
 
-$$\text{Simple Interest (SI)} = \frac{P \times R \times T}{100}$$
+**Simple Interest (SI) = (P × R × T) / 100**
 
 - **P (Principal):** The initial amount of money invested or borrowed.
 - **R (Rate):** The annual interest rate (in percentage).
 - **T (Time):** The duration for which the money is invested or borrowed (in years).
-- **Total Amount:** $P + \text{SI}$
+- **Total Amount:** P + SI
 
 ## Example Calculation
 
@@ -17,9 +17,9 @@ $$\text{Simple Interest (SI)} = \frac{P \times R \times T}{100}$$
 - **Rate (R):** 5% per year
 - **Time (T):** 2 years
 
-$$\text{SI} = \frac{1000 \times 5 \times 2}{100} = 100$$
+**SI = (1000 × 5 × 2) / 100 = 100**
 
-- **Total Amount:** $1,000 + 100 = 1,100$
+- **Total Amount:** 1,000 + 100 = 1,100
 
 ## Features
 
